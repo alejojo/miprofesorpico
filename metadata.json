@@ -1,0 +1,8 @@
+
+{
+  "name": "Profesor Pico: El Genio Animado",
+  "description": "Una aplicación interactiva con una caricatura súper inteligente que responde a cualquier pregunta de forma clara, concisa y con un toque de personalidad.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
